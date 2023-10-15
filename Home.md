@@ -6,7 +6,7 @@ This is a wiki containing documentation for this veggie-hub repository.
 
 - [Vision Statement](https://github.com/thanidacwn/veggie-hub/wiki/Vision-Statement)
 - [Requirements](https://github.com/thanidacwn/veggie-hub/wiki/Requirements)
-- [Development Plan]()
+- [Development Plan](https://github.com/thanidacwn/veggie-hub/wiki/Development-plan)
 
 ## Iteration Plans
 
