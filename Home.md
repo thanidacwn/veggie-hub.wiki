@@ -1,4 +1,4 @@
-# Welcome to the veggie-hub wiki!
+# Welcome to the veggie-hub wiki
 
 This is a wiki containing documentation for this veggie-hub repository.
 
