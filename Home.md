@@ -4,7 +4,7 @@ This is a wiki containing documentation for this veggie-hub repository.
 
 ## Documents
 
-- [Vision Statement]()
+- [Vision Statement](https://github.com/thanidacwn/veggie-hub/wiki/Vision-Statement)
 - [Requirements]()
 - [Development Plan]()
 
