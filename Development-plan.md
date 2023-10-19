@@ -5,35 +5,25 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 
 Iteration | Features
 -- | --
-1 | 
-  | 
-  | 
-  | 
-  | 
-2 | 
-  | 
-  | 
-  | 
-  | 
-  | 
-3 | 
-  | 
-  | 
-  | 
-  | 
-  | 
-4 | 
-  | 
-  | 
-  | 
-  | 
-5 | 
-  | 
-  | 
-  | 
-  | 
-  | 
-  | 
+1 | Create models UML (Domain model)
+  | Initialize the repository on Github, complete the wiki page, and development plan.
+  | Implement the Django model
+  | Externalize configuration
+  | Write tests for models
+2 | Authentication includes OAuth such as Login with Google, Github, and Line.
+  | Write test for user authentication
+  | Improve appearance for login, signup, logout page
+  | Start implement Index, detail views and urls
+3 | Implement detail views and urls
+  | Add navigation between pages.
+  | Write tests for views.
+  | Improve appearance for index and detail pages.
+4 | Implement the results views and urls
+  | Improve overall Appearance
+  | Write tests
+5 | Improve overall Appearance
+  | Refactoring
+6 | Deploy web application.
 
 
 ## Milestones
@@ -41,23 +31,23 @@ Iteration | Features
 
 Iteration | Milestone
 -- | --
-1 | 
-  | 
-  | 
-2 | 
-  | 
-  | 
-  | 
-3 | 
-  | 
-  | 
-4 | 
-  | 
-  | 
-5 | 
-  | 
-  | 
-
+1 | Has domain model for Models
+  | Has github repository
+  | Has all basic Django models
+  | Has tests for models
+  | Important information are externalized
+2 | Has user authentication method
+  | Has test for user authentication
+  | Has login, signup, and logout html page
+  | Implemented basic Index, detail views and urls
+3 | Implemented most of detail views and urls 
+  | Has good pages navigation
+  | Has tests for views
+4 | Implemented results views and urls
+  | Has user-friendly pages appearance
+5 | Has user-friendly pages appearance
+  | Refactored coding
+6 | The web application is deployed
 
 ## Software Process
 * Iterative and Incremental Development with 1 week iterations
