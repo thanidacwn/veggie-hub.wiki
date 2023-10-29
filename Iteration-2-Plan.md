@@ -6,6 +6,7 @@ An application with user authentication method and tests with usable index and d
 2. Improved appearance for login, signup, logout page.
 3. Application has homepage to browse restaurants.
 4. Application has detail page to show the selected restaurant information.
+5. Application has review form for users to add their own reviews.
 
 ## Milestones
 1. Has user authentication method with Login and Register page.
