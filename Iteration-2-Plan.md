@@ -4,11 +4,12 @@ An application with user authentication method and tests with usable index and d
 ## Feature
 1. Added authentication methods including OAuth such as Login with Google, GitHub, and Line With tests.
 2. Improved appearance for login, signup, logout page.
-3. Homepage, Login page, register page, and basic detail page is implemented.
+3. Application has homepage to browse restaurants.
+4. Application has detail page to show the selected restaurant information.
 
 ## Milestones
 1. Has user authentication method with Login and Register page.
-2. Has test for user authentication
+2. Has test for user authentication methods.
 3. Implemented basic index views, detail views with CSS style and URLS.
 
 ## Retrospective
