@@ -26,4 +26,4 @@ TODO
 
 
 ## Task Board
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/thanidacwn/projects/8/views/2).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/thanidacwn/projects/8/views/2).
