@@ -4,7 +4,7 @@ An application with user authentication method and tests with usable index and d
 ## Feature
 1. Added authentication methods including OAuth such as Login with Google, GitHub, and Line With tests.
 2. Improved appearance for login, signup, logout page.
-3. Application has homepage to browse restaurants.
+3. Application has homepage to browse restaurants by categories and state.
 4. Application has detail page to show the selected restaurant information.
 5. Application has review form for users to add their own reviews.
 
