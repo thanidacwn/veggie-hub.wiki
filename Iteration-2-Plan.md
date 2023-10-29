@@ -16,15 +16,21 @@ An application with user authentication method and tests with usable index and d
 ## Retrospective
 ### What went right?
 
-TODO
+We successfully the application with homepage which can browse restaurants to show with their categories and states.
+The application also has user authentication with improved appearance html pages.
+Application's basic detail page is implemented with restaurant information to be shown.
+The review form for users to add their own review is implemented.
 
 ### What went wrong?
 
-TODO
+We have a problem with lack of communication which is the cause of misunderstanding the assigned work 
+and the work done is not the expected assignment, but the work is still finished as planned in the iteration 2 plan.
 
 ### What has been learned?
 
-TODO
+* We learned to communicate more with each other to prevent the misunderstanding.
+* We learned to do more CSS styling with HTML pages.
+* We learned how to use django-allauth to implement user authentication methods.
 
 
 ## Task Board
