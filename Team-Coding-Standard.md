@@ -4,7 +4,7 @@
 2. Write document comments in a standard format in Python docstring.
 3. Use return values instead of side effects when possible.
 4. Review all codes before request pull request to each iteration branch.
-5. Use 4 spaces or 1 tab per an indentation level, but optional for continuation lines.
+5. Use 4 spaces or 1 tab per an indentation level for Python code, but optional for continuation lines.
 6. Avoid trailing whitespace anywhere possible.
 7. Use externalized information for important information(use .env).
 8. Imports should usually be on separate lines except importing from same modules.
