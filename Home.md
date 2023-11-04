@@ -8,7 +8,7 @@ This is a wiki containing documentation for this veggie-hub repository.
 - [User Stories](https://docs.google.com/document/d/12w1AzzW_BKgx-llz616H-I_8fcUWaSO55v1nTVQmWJ0/edit?usp=sharing)
 - [UML Diagram](https://cdn.discordapp.com/attachments/1151530260391800933/1164066873445453824/VeggieHub-DomainModel-v2.drawio.png?ex=6541dcc1&is=652f67c1&hm=86dafae6aaf98e8b02f1f15757541cc2971ec9c50f27c7c57471c33e2f186442&)
 - [Use Case Diagram](https://github.com/thanidacwn/veggie-hub/wiki/Use-Case-Diagram)
-- [Fully Dressed Use Case Diagram](https://github.com/thanidacwn/veggie-hub/wiki/Fully-dressed-use-cases)
+- [Fully Dressed Use Case](https://github.com/thanidacwn/veggie-hub/wiki/Fully-dressed-use-cases)
 - [Vision Statement](https://github.com/thanidacwn/veggie-hub/wiki/Vision-Statement)
 - [Requirements](https://github.com/thanidacwn/veggie-hub/wiki/Requirements)
 - [Development Plan](https://github.com/thanidacwn/veggie-hub/wiki/Development-plan)
