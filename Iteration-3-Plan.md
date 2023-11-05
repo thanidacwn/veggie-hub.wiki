@@ -18,13 +18,16 @@ An application with finished detail views with CSS styling, good navigation betw
 
 ## Retrospective
 ### What went right?
-
+We finished all the works faster than expected, so we will make a new bookmark feature for user to bookmark their restaurant as an extra in next iteration.
 
 ### What went wrong?
-
+Still lack of communication is a bit of a problem. The understanding of the tasks is the same this time, but there are one duplicated work that have been done. If there are more communication between each teammate about finishing some tasks.
 
 ### What has been learned?
-
+1. We learned more about tailwind CSS.
+2. We learned how to balance assigned work for each member.
+3. We learned to communicate more about the tasks' detail so that everyone are on the same page.
+4. We learned how to understand others coding style when try to help with each other.
 
 
 ## Task Board
