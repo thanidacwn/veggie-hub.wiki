@@ -17,14 +17,14 @@ Have an application with improved appearance, new bookmark feature, and complete
 
 ## Retrospective
 ### What went right?
-TBD
+All the major milestones are completed which included new bookmark function, all tests, installation guidelines, and most of the code already matching with PEP8 rules when it is possible.
 
 ### What went wrong?
-TBD
+As there is an optional task implemented in this iteration, we underestimate the time required for this new function to be actually implemented which lead to not enough time for other tasks. We manage other works by lending hand to others and adjust some tasks to the next iteration.
 
 ### What has been learned?
-TBD
-
+* We learned to be flexible to handle unexpected problems which occurs during the progress.
+* We learned to lend hands and reassign works to more suitable person at times.
 
 ## Task Board
 All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/thanidacwn/projects/8/views/5).
