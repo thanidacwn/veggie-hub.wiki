@@ -14,13 +14,17 @@ Have an application with no major bugs and having tests that cover all the main 
 
 ## Retrospective
 ### What went right?
-TBD
+We are able to deployed as planned and bug fixing as far as we can hunt them. 
+More tests are added as well as reformatting some parts to match PEP8 and flake8 style.
 
 ### What went wrong?
-TBD
+The deployment is taking more time than expected thus consuming time for other tasks. 
+We don't have enough time for E2E tests which we will move this task to the next iteration.
 
 ### What has been learned?
-TBD
+* We learned to better estimate the effort that the tasks required.
+* We learned how to deploy our application on heroku.
+* We learned how to hunt for bugs and fix them as needed.
 
 ## Task Board
 All tasks were recorded on the [Project Board for Iteration 5](https://github.com/users/thanidacwn/projects/8/views/7).
