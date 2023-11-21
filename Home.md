@@ -21,3 +21,4 @@ This is a wiki containing documentation for this veggie-hub repository.
 - [Iteration 3 Plan](https://github.com/thanidacwn/veggie-hub/wiki/Iteration-3-Plan)
 - [Iteration 4 Plan](https://github.com/thanidacwn/veggie-hub/wiki/Iteration-4-Plan)
 - [Iteration 5 Plan](https://github.com/thanidacwn/veggie-hub/wiki/Iteration-5-Plan)
+- [Iteration 6 Plan](https://github.com/thanidacwn/veggie-hub/wiki/Iteration-6-Plan)
