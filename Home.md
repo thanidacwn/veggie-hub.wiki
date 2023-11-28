@@ -15,6 +15,7 @@ This is a wiki containing documentation for this veggie-hub repository.
 - [Requirements](https://github.com/thanidacwn/veggie-hub/wiki/Requirements)
 - [Development Plan](https://github.com/thanidacwn/veggie-hub/wiki/Development-plan)
 - [Team Coding Standard/Guide](https://github.com/thanidacwn/veggie-hub/wiki/Team-Coding-Standard)
+- [Veggie-Hub Presentation slide](https://www.canva.com/design/DAF1QyJ6APY/aPabJ7lZxeLlx6130blylw/edit?utm_content=DAF1QyJ6APY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## Iteration Plans
 - [All Task Board](https://github.com/users/thanidacwn/projects/8)
