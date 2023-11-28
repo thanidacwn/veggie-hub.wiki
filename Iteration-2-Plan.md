@@ -16,7 +16,7 @@ An application with user authentication method and tests with usable index and d
 ## Retrospective
 ### What went right?
 
-We successfully the application with homepage which can browse restaurants to show with their categories and states.
+We successfully have the application with homepage which can browse restaurants to show with their categories and states.
 The application also has user authentication with improved appearance html pages.
 Application's basic detail page is implemented with restaurant information to be shown.
 The review form for users to add their own review is implemented.
